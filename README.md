@@ -15,8 +15,9 @@ Does waiting longer for an appointment make people less likely to turn up?
 Do SMS reminders actually help?
 Which groups of patients miss appointments the most?
 Do the neighbourhood or the day of the week make a difference?
+
 🔎 What I found
-#	Finding
+	Finding
 1	20.2% of appointments are missed (22,314 out of 110,521).
 2	Waiting time is the biggest factor. Same-day appointments are missed only 4.7% of the time, but appointments booked 15+ days ahead are missed about 33% of the time.
 3	SMS reminders seem to help. At first glance, people who got an SMS missed more appointments (27.6% vs 16.7%). But SMS is only sent for appointments booked 3+ days ahead, which are riskier anyway. Comparing like with like, people who got an SMS missed fewer appointments at every waiting time. This is a good example of Simpson's paradox.
@@ -29,7 +30,8 @@ Do the neighbourhood or the day of the week make a difference?
 
 These are associations, not proof of cause. For example, a proper experiment would be needed to prove that SMS reminders reduce no-shows.
 
-🧹 How the data was cleaned
+
+ How the data was cleaned
 
 The raw file was checked for missing values, duplicates and errors:
 
@@ -42,6 +44,7 @@ Tidying: fixed column names (Hipertension → Hypertension, Handcap → Handicap
 
 Full details are in the notebook and in the cleaning report.
 
+
 📂 What's in this repository
 File	What it is
 Healthcare_NoShow_Analysis.ipynb	The main notebook: cleaning, analysis, 15 charts and insights
@@ -50,36 +53,26 @@ Healthcare_cleaned.csv	The cleaned dataset (created by the notebook)
 Healthcare_removed_rows.csv	The 5 rows removed during cleaning
 clean_healthcare.py	The cleaning steps as a standalone Python script
 Healthcare_Data_Cleaning_Report.docx	A short written report on the cleaning
-▶️ How to run it
-Download or clone this repository.
-Make sure you have Python and these libraries:
-pip install pandas numpy matplotlib seaborn scipy notebook
-Keep Healthcare.csv in the same folder as the notebook.
-Start Jupyter and open the notebook:
-jupyter notebook
-Choose Kernel → Restart & Run All.
 
-You can also run just the cleaning step from the command line:
-
-python clean_healthcare.py Healthcare.csv output_folder
-
-Using Google Colab? Upload the notebook, then upload Healthcare.csv using the folder icon on the left, and run all cells.
 
 🛠️ Tools used
 Python (pandas, NumPy)
 matplotlib & seaborn for visualisations
 SciPy for statistical tests (chi-square, Mann-Whitney U)
 Jupyter Notebook
+
 💡 Ideas for clinics (based on the findings)
 Send an extra reminder, or ask for confirmation, for appointments booked more than two weeks ahead.
 Keep SMS reminders, and consider sending them for shorter-notice bookings too.
 Focus reminders on teenagers and young adults.
 Look into barriers like transport and opening hours in the neighbourhoods with the highest no-show rates.
 Watch out for double bookings.
+
 ⚠️ Limitations
 The data covers only about 6 weeks (April to June 2016) in one area, so seasonal patterns can't be checked.
 Patient IDs were damaged in the file, so all results are at appointment level, not patient level.
 Some unusual values (such as ages over 100) couldn't be checked against a source.
+
 🚀 What I'd do next
 
 Build a simple prediction model (for example logistic regression) using waiting time, age, SMS and neighbourhood to estimate which appointments are most likely to be missed.
