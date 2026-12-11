@@ -34,7 +34,6 @@ I wanted to answer a few simple questions:
 | 8 | Day of the week and date make very little difference. |
 | 9 | 618 possible double bookings were found, and they were missed far more often (34.6% vs 20.1%). |
 
-> These are **associations, not proof of cause**. For example, a proper experiment would be needed to prove that SMS reminders reduce no-shows.
 
 ---
 
@@ -66,7 +65,7 @@ Full details are in the notebook and in the cleaning report.
 
 
 
-**Using Google Colab?** Upload the notebook, then upload `Healthcare.csv` using the folder icon on the left, and run all cells.
+
 
 ---
 
