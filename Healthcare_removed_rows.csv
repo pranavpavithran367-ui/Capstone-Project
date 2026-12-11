@@ -1,6 +1,0 @@
-Patient ID,Appointment ID,Gender,ScheduledDay,AppointmentDay,Age,Neighbourhood,Scholarship,Hypertension,Diabetes,Alcoholism,Handicap,SMS_received,No_Show,Data Check,Scheduled_DateTime,Appointment_Date,Lead_Days,Reason
-7.90E+12,5715660,F,2016-05-18T14:50:41Z,2016-05-17T00:00:00Z,19,SANTO ANTÔNIO,0,0,0,0,1,0,Yes,Check,18/05/2016 14:50,17/05/2016,-1,Appointment date is before the scheduled date
-7.84E+12,5679978,M,2016-05-10T10:51:53Z,2016-05-09T00:00:00Z,38,RESISTÊNCIA,0,0,0,0,1,0,Yes,Check,10/05/2016 10:51,09/05/2016,-1,Appointment date is before the scheduled date
-9.98E+14,5686628,F,2016-05-11T13:49:20Z,2016-05-05T00:00:00Z,81,SANTO ANTÔNIO,0,0,0,0,0,0,Yes,Check,11/05/2016 13:49,05/05/2016,-6,Appointment date is before the scheduled date
-2.43E+13,5664962,F,2016-05-05T13:43:58Z,2016-05-04T00:00:00Z,22,CONSOLAÇÃO,0,0,0,0,0,0,Yes,Check,05/05/2016 13:43,04/05/2016,-1,Appointment date is before the scheduled date
-3.79E+12,5655637,M,2016-05-04T06:50:57Z,2016-05-03T00:00:00Z,7,TABUAZEIRO,0,0,0,0,0,0,Yes,Check,04/05/2016 06:50,03/05/2016,-1,Appointment date is before the scheduled date
